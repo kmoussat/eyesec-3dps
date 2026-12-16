@@ -11,3 +11,8 @@
 - Ken: VMware Fusion available locally for Photon OS appliance work (Phase 6). Ken asked whether smart radio calculations (ToA, TDoA, AoA, fingerprinting) improve Wi-Fi-only positioning.
 - Web research (3 searches) summarized in docs/PHYSICS.md. Unverified: all figures are from papers/surveys, none reproduced.
 - Memory note and MEMORY.md index line added (outside repo). Undo: delete docs/PHYSICS.md.
+
+## 2026-12-16 Repo published
+- Ken's hardware: Pixel 9 (Android, has Wi-Fi RTT hardware per Google spec, UNVERIFIED on device), macOS laptop, home network in France with an SFR box and one repeater.
+- Created public repo github.com/kmoussat/eyesec-3dps (API, personal token from Keychain via credlib, not printed) and pushed branch main.
+- Undo: delete the repo on GitHub; `git remote remove origin`.
