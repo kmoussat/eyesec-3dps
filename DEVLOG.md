@@ -6,3 +6,8 @@
 - Not done: no GitHub remote, nothing pushed (needs Ken's OK on name and visibility).
 - Undo: delete this folder.
 - Next: Phase 1 bench spike; need Ken's inventory of phones, laptops, APs.
+
+## 2026-12-16 Physics research and Fusion note
+- Ken: VMware Fusion available locally for Photon OS appliance work (Phase 6). Ken asked whether smart radio calculations (ToA, TDoA, AoA, fingerprinting) improve Wi-Fi-only positioning.
+- Web research (3 searches) summarized in docs/PHYSICS.md. Unverified: all figures are from papers/surveys, none reproduced.
+- Memory note and MEMORY.md index line added (outside repo). Undo: delete docs/PHYSICS.md.
